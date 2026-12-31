@@ -1,0 +1,52 @@
+name: Feature request
+description: Something the robot could do or a question it could answer
+title: "feat: "
+labels: ["enhancement"]
+assignees:
+  - zaccesss
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do?
+      description: "Describe it from the point of view of somebody who meets the robot or reads the notebook."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: "What is hard or missing today?"
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part does it touch?
+      description: "Pick the main one."
+      options:
+        - "Rules, safety checks or logic"
+        - "Learning"
+        - "When to ask"
+        - "The made-up missions"
+        - "Tests"
+        - "Documentation"
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: What happens when it goes wrong?
+      description: "A missing reading, a wrong guess given with confidence, nobody there to answer."
+    validations:
+      required: true
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: "Required. Did AI help you find, test or check this? Write the title and description yourself either way. See the [AI policy](https://github.com/zaccesss/ai-policy). Dictation, translation and spelling tools do not count."
+      options:
+        - No AI was used
+        - "Yes: AI helped me find, test or check it"
+    validations:
+      required: true

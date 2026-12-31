@@ -1,0 +1,68 @@
+name: Bug report
+description: The robot, a notebook or a test does something it should not
+title: "fix: "
+labels: ["bug"]
+assignees:
+  - zaccesss
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      description: "Pick the closest one."
+      options:
+        - The robot's code
+        - A notebook
+        - The tests
+        - Installing it
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: "Paste the whole error if there is one. For a notebook, say which one and which cell."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: "A link to the line in docs/design.md helps if there is one."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      description: "Start from a fresh install and say what you ran."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "The release or the commit, such as v1.0.0."
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Computer and versions
+      description: "The system, `python --version` and the output of `pip list` if a number or an import is the problem."
+    validations:
+      required: false
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: "Required. Did AI help you find, test or check this? Write the title and description yourself either way. See the [AI policy](https://github.com/zaccesss/ai-policy). Dictation, translation and spelling tools do not count."
+      options:
+        - No AI was used
+        - "Yes: AI helped me find, test or check it"
+    validations:
+      required: true

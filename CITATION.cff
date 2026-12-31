@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Delivery Robot
+abstract: >-
+  A simulated campus delivery robot in Python that goes from fixed rules to logic to learning and works out when it should stop and ask a person for help, on made-up missions whose true answers are known.
+authors:
+  - family-names: Adjei
+    given-names: Isaac
+    website: https://isaacadjei.me
+version: 1.0.0
+date-released: "2026-12-31"
+repository-code: https://github.com/zaccesss/delivery-robot
+license: MIT
+type: software
+keywords:
+  - machine learning
+  - robotics
+  - human in the loop
+  - simulation
+  - decision making
+  - python
