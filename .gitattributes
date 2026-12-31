@@ -1,0 +1,6 @@
+# Normalise line endings to LF on commit, LF on checkout
+* text=auto eol=lf
+*.png binary
+
+# keeps the language bar about the code and not the saved charts
+*.ipynb linguist-documentation
