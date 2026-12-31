@@ -15,7 +15,8 @@ dependencies = ["numpy>=2", "pandas>=2.2", "scikit-learn>=1.5", "matplotlib>=3.9
 
 [project.optional-dependencies]
 notebooks = ["ipykernel", "nbclient", "nbformat"]
-digits = ["tensorflow>=2.18"]
+# TensorFlow 2.22 cannot be imported with NumPy 2.6
+digits = ["tensorflow>=2.18", "numpy<2.6"]
 
 [project.urls]
 Repository = "https://github.com/zaccesss/delivery-robot"
